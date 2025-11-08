@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Phone Store",
+    "slug": "phone-store-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "scheme": "phone-store",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phonestore.mobile"
+    },
+    "android": {
+      "package": "com.phonestore.mobile",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "phone-store"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    }
+  }
+}
+
